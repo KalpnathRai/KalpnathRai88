@@ -1,12 +1,10 @@
-# KalpnathRai88
-
 <div align="center">
 
   <!-- Waving Banner with Name (Dark Violet to Soft Purple) -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:7c3aed,100:c4b5fd&height=220&section=header&text=Kalp%20Nath%20Rai&fontSize=48&fontAlignY=46&fontColor=ffffff" width="100%" alt="Kalp Nath Rai" />
 
   <!-- Animated Typing Headline -->
-  <a href="https://github.com/KalpnathRai">
+  <a href="https://github.com/kalpnath31788">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&lines=Cloud+%26+DevSecOps+Engineer+(5%2B+Yrs+Exp);Cloud+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);CI%2FCD+(ADO+%E2%80%A2+GitHub+Actions+%E2%80%A2+Jenkins);Terraform+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Helm;Cloud+Security+%E2%80%A2+Platform+Engineering;AI+%26+Agentic+Cloud+Security+%E2%80%A2+MCP+%26+RAG" alt="Typing SVG" />
   </a>
 
@@ -20,7 +18,7 @@
     <a href="https://www.linkedin.com/in/kalp-nath-rai-39848820" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://github.com/KalpnathRai?tab=repositories">
+    <a href="https://github.com/kalpnath31788?tab=repositories">
       <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
     <a href="#">
@@ -135,11 +133,11 @@ G --> M["Model Context Protocol · RAG · AI Agents"]
 
 | Repository | Focus Area | Technologies |
 | :--- | :--- | :--- |
-| **[azure-enterprise-landingzone](https://github.com/KalpnathRai)** | Production-grade multi-subscription landing zone with Hub-and-Spoke networking and governance guardrails | `Terraform` `Azure CAF` `Azure Policy` `Hub-Spoke` |
-| **[devsecops-golden-pipeline](https://github.com/KalpnathRai)** | Multi-stage CI/CD security template featuring automated SAST, secret detection, IaC scanning, and cost gating | `Azure DevOps` `GitHub Actions` `Checkov` `GitLeaks` `Trivy` |
-| **[aks-production-baseline](https://github.com/KalpnathRai)** | Secure AKS cluster deployment with Azure CNI, Key Vault CSI secret driver, and Helm release workflows | `Kubernetes` `AKS` `Helm` `Docker` `Key Vault` |
-| **[devsecops-mcp-agent](https://github.com/KalpnathRai)** | Model Context Protocol (MCP) server integration enabling AI agents to scan IaC and triage pipeline build logs | `MCP` `Python` `AI Agents` `Checkov` `DevOps` |
-| **[finops-cloud-waste-cleanup](https://github.com/KalpnathRai)** | Automated scripts to detect and remediate unattached disks, idle public IPs, and underutilized VMs | `Python` `PowerShell` `Azure CLI` `FinOps` |
+| **[azure-enterprise-landingzone](https://github.com/kalpnath31788)** | Production-grade multi-subscription landing zone with Hub-and-Spoke networking and governance guardrails | `Terraform` `Azure CAF` `Azure Policy` `Hub-Spoke` |
+| **[devsecops-golden-pipeline](https://github.com/kalpnath31788)** | Multi-stage CI/CD security template featuring automated SAST, secret detection, IaC scanning, and cost gating | `Azure DevOps` `GitHub Actions` `Checkov` `GitLeaks` `Trivy` |
+| **[aks-production-baseline](https://github.com/kalpnath31788)** | Secure AKS cluster deployment with Azure CNI, Key Vault CSI secret driver, and Helm release workflows | `Kubernetes` `AKS` `Helm` `Docker` `Key Vault` |
+| **[devsecops-mcp-agent](https://github.com/kalpnath31788)** | Model Context Protocol (MCP) server integration enabling AI agents to scan IaC and triage pipeline build logs | `MCP` `Python` `AI Agents` `Checkov` `DevOps` |
+| **[finops-cloud-waste-cleanup](https://github.com/kalpnath31788)** | Automated scripts to detect and remediate unattached disks, idle public IPs, and underutilized VMs | `Python` `PowerShell` `Azure CLI` `FinOps` |
 
 ---
 

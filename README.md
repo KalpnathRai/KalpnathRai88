@@ -2,12 +2,12 @@
 
 <div align="center">
 
-  <!-- Waving Banner with Name (Executive Dark Slate to Ocean Blue & Electric Cyan) -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,50:0052cc,100:00c6ff&height=220&section=header&text=Kalp%20Nath%20Rai&fontSize=48&fontAlignY=46&fontColor=ffffff" width="100%" alt="Kalp Nath Rai" />
+  <!-- Waving Banner with Name (Dark Violet to Soft Purple) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:7c3aed,100:c4b5fd&height=220&section=header&text=Kalp%20Nath%20Rai&fontSize=48&fontAlignY=46&fontColor=ffffff" width="100%" alt="Kalp Nath Rai" />
 
   <!-- Animated Typing Headline -->
   <a href="https://github.com/KalpnathRai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0052CC&center=true&vCenter=true&width=680&lines=Cloud+%26+DevSecOps+Engineer+(5%2B+Yrs+Exp);Cloud+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);CI%2FCD+(ADO+%E2%80%A2+GitHub+Actions+%E2%80%A2+Jenkins);Terraform+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Helm;Cloud+Security+%E2%80%A2+Platform+Engineering;AI+%26+Agentic+Cloud+Security+%E2%80%A2+MCP+%26+RAG" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&lines=Cloud+%26+DevSecOps+Engineer+(5%2B+Yrs+Exp);Cloud+(AWS+%E2%80%A2+Azure+%E2%80%A2+GCP);CI%2FCD+(ADO+%E2%80%A2+GitHub+Actions+%E2%80%A2+Jenkins);Terraform+%E2%80%A2+Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Helm;Cloud+Security+%E2%80%A2+Platform+Engineering;AI+%26+Agentic+Cloud+Security+%E2%80%A2+MCP+%26+RAG" alt="Typing SVG" />
   </a>
 
   <p align="center">
